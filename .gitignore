@@ -1,0 +1,10 @@
+.DS_Store
+_markdown_book
+*.aux
+*.log
+*.err
+*.lua
+*.out
+*.gz
+*.tex
+*.toc
