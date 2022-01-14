@@ -6,5 +6,4 @@ _markdown_book
 *.lua
 *.out
 *.gz
-*.tex
 *.toc
