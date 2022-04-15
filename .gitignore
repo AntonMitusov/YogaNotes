@@ -1,5 +1,6 @@
 .DS_Store
-_markdown_book
+_markdown_book/
+_markdown_Yoga-Notes/
 *.aux
 *.log
 *.err
