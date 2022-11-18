@@ -1,6 +1,6 @@
 #!/bin/bash
 i="0"
-for f in *.txt
+for f in *.md
     do
         f1=$(head -n1 "$f") 
         #f1=${f1//#/}
@@ -13,7 +13,7 @@ for f in *.txt
 
         f1=$(printf "%02d " $i)$f1
         f1=${f1// /-}
-        f1="$f1.txt"
+        f1="$f1.md"
         mv -n "$f" "$f1"
         i=$((i+1))
     done
