@@ -1,7 +1,14 @@
 #!/bin/bash
-#echo > part.tex
-sed -i '' -e '/markdownInput/d' book.tex
-for f in *.txt 
+
+# Обнавляем и добовляем главы в файл. 
+# Скрипт не меняет файл, только выдает результат в стандартныйх выход.
+
+# Убираем строки с первого вхождения вставки маркдовн файла и до конца
+sed '/markdownInput/,$d' yoga-notes.tex
+
+for f in [[:digit:]]*.md # файлы начинающиеся на цифру
     do
-        echo \\markdownInput{$f} >> part.tex
+        echo \\markdownInput{$f}
     done
+
+echo \\end{document} # конец док. латех
