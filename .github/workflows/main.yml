@@ -1,0 +1,26 @@
+name: Build Typst Book
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'main.typ' # Сборка запустится только если изменился этот файл
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Typst
+        uses: typst-community/setup-typst@v3 # Устанавливает свежий Typst за пару секунд
+
+      - name: Compile PDF
+        run: typst compile main.typ yoga-notes.pdf
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: yoga-notes
+          path: yoga-notes.pdf
