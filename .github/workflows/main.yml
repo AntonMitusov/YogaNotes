@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@main
 
       - name: Setup Typst
-        uses: typst-community/setup-typst@v3 # Устанавливает свежий Typst за пару секунд
+        uses: typst-community/setup-typst@main # Устанавливает свежий Typst за пару секунд
 
       - name: Install PT Serif font
         run: sudo apt-get update && sudo apt-get install -y fonts-paratype
@@ -24,7 +24,7 @@ jobs:
         run: typst compile main.typ yoga-notes.pdf
 
       - name: Upload PDF artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@main
         with:
           name: yoga-notes
           path: yoga-notes.pdf
