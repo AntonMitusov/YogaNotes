@@ -196,3 +196,4 @@ footer: context {
 #note("72-ideal-psyche.md")
 #note("73-class.md")
 #note("74-sutra-2-47.md")
+#note("75-mudra.md")
