@@ -1,6 +1,7 @@
 name: Build Typst Book
 
 on:
+  workflow_dispatch: # Добавляет кнопку ручного запуска в интерфейсе GitHub
   push:
     branches: [ main ]
     paths:
